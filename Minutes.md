@@ -13,17 +13,23 @@
 
 Attendees included: Aaron, Baldev, Nathan, Jeff, LinGe, Brian
 
-### iValt status updates provided by Baldev
+### iValt status 
+
+Updates provided by Baldev.
 * Issues where the provider needs every SMS user to be approved by the carrier. Having t-mobile approve part of the registration process
 * User authentication is required before biometrics can be used.
 
-### QuSecure status updates provided by Jeff, Nathan Barnett, and Aaron Wentzel
+### QuSecure status 
+
+Updates provided by Jeff, Nathan Barnett, and Aaron Wentzel.
 * Architectural review of new baseline infrastructure has been reviewed by all parties and is approved
 * Significant progress was made in the past week to script major parts of the system VPC, subnets, gateway, routing tables, security groups, and installer and proxy machines.
 * Next steps to finish scripting in Terraform and test installation, test configuration, etc.
 * Nathan to schedule a meeting to review QuEverywhere Dashboard
 * Nathan to implement without white glove services to give better insight back to QuSecure on our experience installing, configuring, and updating.
 
-### TechSlayer status updates provided by Aaron Wentzel and Baldev. 
+### TechSlayer status
+
+Updates provided by Aaron Wentzel and Baldev. 
 * iValt has completed its scan and is working to mitigate all issues.
 * TAS has completed its scan and is working through the full SOC/2 compliance process
