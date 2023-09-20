@@ -1,15 +1,21 @@
-## August 30th, 2023
+## September 20th, 2023
 
-1. Introductions: Nathan, Petrus, LinGe, Brian L, Jeff, Craig, Garrison, Brian, Baldev, Skip in attendance.
-2. Introductions for those new to the meeting.
-3. Nathan Barnett to ask technical questions and tentatively schedule future technical meetings outside the Team vSync.
-4. Updates on iValt from Baldev regarding iOS/Android rollouts of Geofencing.
-5. Updates on QuSecure from Craig on TechSlayer PenTesting and process. We've all now had initial scans and working to remediate them.
-6. Updates on QuSecure from Garrison on team structure and general guidance.
-7. Updates on TAS from Aaron, that SOW is now pending DocuSign completion. Also, received information on obtaining a Splunk Ent Dev license.
-8. Nate / Jeff / LinGe to schedule a new meeting to review QuProtect management plane for context on how Splunk is integrated and for awareness on management of Qu Products.
+Attendees included: Aaron, Bob, Craig, Nate, Nathan, Jeff, LinGe, Brian, Skip
 
-## September 14th, 2023
+### iValt 
+* Update via email from Baldev, "we have our app in the app stores and ready for testing by your team and it has the features we had discussed in prior meetings."
+
+### QuSecure 
+* We found some additional dependency requirements for a registry and Splunk non-cloud versions that may require additional resources and cost. We will provide feedback on this in an email. Otherwise, making good progress on the implementation initial POC infrastructure.
+* Craig mentioned the delineation in the tech stack in the context of compliance. Will add new feature request to provide any middle or backend details that may be required for compliance and that could potentially be included as part of the initial implementation. For example, we will have a Web Component that easily integrates to bring the UX for User Management. What if one step further we also provide the backend through a script to define the data model or any key points related to compliance? Seems like a great idea.
+
+### TAS
+* Continuing to work on Scoping for SOC2
+* Evaluating Yubikey infrastructure
+* To engage with Forrester on PQS
+
+
+## September 13th, 2023
 
 Attendees included: Aaron, Baldev, Nathan, Jeff, LinGe, Brian
 
@@ -33,3 +39,14 @@ Updates provided by Jeff, Nathan Barnett, and Aaron Wentzel.
 Updates provided by Aaron Wentzel and Baldev. 
 * iValt has completed its scan and is working to mitigate all issues.
 * TAS has completed its scan and is working through the full SOC/2 compliance process
+
+## August 30th, 2023
+
+1. Introductions: Nathan, Petrus, LinGe, Brian L, Jeff, Craig, Garrison, Brian, Baldev, Skip in attendance.
+2. Introductions for those new to the meeting.
+3. Nathan Barnett to ask technical questions and tentatively schedule future technical meetings outside the Team vSync.
+4. Updates on iValt from Baldev regarding iOS/Android rollouts of Geofencing.
+5. Updates on QuSecure from Craig on TechSlayer PenTesting and process. We've all now had initial scans and working to remediate them.
+6. Updates on QuSecure from Garrison on team structure and general guidance.
+7. Updates on TAS from Aaron, that SOW is now pending DocuSign completion. Also, received information on obtaining a Splunk Ent Dev license.
+8. Nate / Jeff / LinGe to schedule a new meeting to review QuProtect management plane for context on how Splunk is integrated and for awareness on management of Qu Products.
