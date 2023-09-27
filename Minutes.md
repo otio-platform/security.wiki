@@ -1,3 +1,19 @@
+## September 27th, 2023
+
+Attendees included: Baldev, Bob, Nate, Nathan, Jeff, LinGe, Skip, and Garrison
+
+### iValt 
+* Baldev discussed the new version of the mobile application and informed us that is is now available on Android and iOS.
+* Nate demonstrated Otio's login experience w/ iValt integration. Nate will provide documentation on further improvements that could be made.
+
+### QuSecure 
+* Standing by for Nathan as needed during the installation procedure.
+* Skip requested documentation on deliverables and expectations.
+
+### TAS
+* Nathan Barrett completed the Splunk implementation and is mid-way through OpenShift cluster install and will proceed QuEverywhere installation.
+
+
 ## September 20th, 2023
 
 Attendees included: Aaron, Bob, Craig, Nate, Nathan, Jeff, LinGe, Brian, Skip
