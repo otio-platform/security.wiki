@@ -1,3 +1,21 @@
+## October 4th, 2023
+
+Attendees included: Krishan, Stout, Barnett, Sanzeri, Debban, Lottman, Kent Buss, Knapp
+
+### iValt 
+* POC on mobile solution implementation on iOT solution from iValt.
+* Brown had a conflict today, so will perform a demo of PassKey implementation next week on iValt / Otio solution.
+* Brown provided Baldev with future feature requests.
+
+### QuSecure 
+* Brian discussed the QProtect target date on the work back schedule from November 1st, similar to what Skip had discussed last week. This timeline aligns to our internal timeline. Aaron absolutely needs completion with at least one month remaining on POC to project operational costs in production.
+* Skip to provide pricing on production with 250-500 users. Skip's visit in Tucson next Wed/Thu.
+* Garrison to provide a schedule, if possible, in markdown to be added in this Wiki.
+
+### TAS
+* Nathan has completed the OpenShift server configuration to move forward on the next step.
+
+
 ## September 27th, 2023
 
 Attendees included: Baldev, Bob, Nate, Nathan, Jeff, LinGe, Skip, and Garrison
