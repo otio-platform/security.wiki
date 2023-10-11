@@ -1,3 +1,19 @@
+## October 11th, 2023
+
+Attendees included: Barnett, Kent Buss, Knapp, Krishan, Lottman, Qui
+
+### iValt 
+* An updated IoT package for Rasberry Pi was provided by Krishan to TAS.
+* Updated mobile app software was updated last week and another round of updates is soon to be available this week related to security improvements.
+
+### QuSecure 
+* Lottman provided the workback schedule detail in Word to be used by TAS moving forward.
+* On schedule with QuProtect install by next Wednesday.
+
+### TAS
+* Server, Workers, and Controllers with Bootstrap installers are set up and configured. Ready for OpenShift installation to begin tomorrow (Thur).
+
+
 ## October 4th, 2023
 
 Attendees included: Krishan, Stout, Barnett, Sanzeri, Debban, Lottman, Kent Buss, Knapp
