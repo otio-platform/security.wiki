@@ -1,3 +1,23 @@
+## October 18th, 2023
+
+Attendees included: Barnett, Kent Buss, Knapp, Krishan, Lottman, Qui
+
+### iValt 
+* Baldev reporting on some FIDO2 standards and how iValt integrates with this standard. May be available in the next week.
+* Baldev reports that the latest version is still in the app store. The next round of updates to be available at the end of the month.
+* Nate Brown gearing for user patterns on the front-end stack with documentation and is expected to publish at the end of the month.
+* Aaron to discuss AI / ML models to suggest progressively enhanced security which would tie into the user patterns under development by TAS. (parking lot)
+* Aaron to discuss with Brian/Baldev on Authenticator apps and implementations. (parking lot)
+
+### QuSecure 
+* Brian Lottman to discuss the process per the schedule to have QuSecure start installing today.
+* Nathan Barnett's on a week delay for QuProtect to be installed. This puts the project at risk. Catchup work is required to regain traction on the schedule.
+
+### TAS
+* Quick status check around teams on TechSlayer.
+* At risk of 11/1 due to lost week of effort. Will try to recover last traction.
+
+
 ## October 11th, 2023
 
 Attendees included: Barnett, Kent Buss, Knapp, Krishan, Lottman, Qui
