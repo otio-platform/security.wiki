@@ -1,6 +1,24 @@
+## November 1th, 2023
+
+Attendees included: Barnett, Kent Buss, Debban, Knapp, Krishan, Lottman, Qui, Wentzel
+
+### iValt 
+* New app update in app stores in mid-November with security fixes.
+
+### QuSecure 
+* Brian reported on the status from QuProtect. We're on step 13 with 10 more to go in order to get up and running.
+* Jeff reports that we are on the first of three installer bundles. Any updates to the configuration file require a fresh reinstall because certificates were updated.
+
+### TAS
+* Nathan recently sent Jeff an email with the installer saving images to the registry server. The current issue may be related to the firewall port 5000 and configurations may be necessary for the registry services. Jeff and Nathan will work together to resolve this installer issue.
+* Aaron to reach out to Skip in regards to license terms and flexibility.
+* Nathan estimates remaining Splunk heavy forwarder section and QuEverywhere may take additional time. Estimate one more week. Status update on Friday afternoon. May implement daily standup syncs as needed to work through remaining items.
+* Aaron met with TechSlayer on iValt IoT solution.
+
+
 ## October 18th, 2023
 
-Attendees included: Barnett, Kent Buss, Knapp, Krishan, Lottman, Qui
+Attendees included: Barnett, Kent Buss, Knapp, Krishan, Lottman, Qui, Wentzel
 
 ### iValt 
 * Baldev reporting on some FIDO2 standards and how iValt integrates with this standard. May be available in the next week.
@@ -20,7 +38,7 @@ Attendees included: Barnett, Kent Buss, Knapp, Krishan, Lottman, Qui
 
 ## October 11th, 2023
 
-Attendees included: Barnett, Kent Buss, Knapp, Krishan, Lottman, Qui
+Attendees included: Barnett, Kent Buss, Knapp, Krishan, Lottman, Qui, Wentzel
 
 ### iValt 
 * An updated IoT package for Rasberry Pi was provided by Krishan to TAS.
@@ -36,7 +54,7 @@ Attendees included: Barnett, Kent Buss, Knapp, Krishan, Lottman, Qui
 
 ## October 4th, 2023
 
-Attendees included: Krishan, Stout, Barnett, Sanzeri, Debban, Lottman, Kent Buss, Knapp
+Attendees included: Krishan, Stout, Barnett, Sanzeri, Debban, Lottman, Kent Buss, Knapp, Wentzel
 
 ### iValt 
 * POC on mobile solution implementation on iOT solution from iValt.
@@ -54,7 +72,7 @@ Attendees included: Krishan, Stout, Barnett, Sanzeri, Debban, Lottman, Kent Buss
 
 ## September 27th, 2023
 
-Attendees included: Baldev, Bob, Nate, Nathan, Jeff, LinGe, Skip, and Garrison
+Attendees included: Baldev, Bob, Nate, Nathan, Jeff, LinGe, Skip, and Garrison, Wentzel
 
 ### iValt 
 * Baldev discussed the new version of the mobile application and informed us that is is now available on Android and iOS.
@@ -70,7 +88,7 @@ Attendees included: Baldev, Bob, Nate, Nathan, Jeff, LinGe, Skip, and Garrison
 
 ## September 20th, 2023
 
-Attendees included: Aaron, Bob, Craig, Nate, Nathan, Jeff, LinGe, Brian, Skip
+Attendees included: Aaron, Bob, Craig, Nate, Nathan, Jeff, LinGe, Brian, Skip, Wentzel
 
 ### iValt 
 * Update via email from Baldev, "we have our app in the app stores and ready for testing by your team and it has the features we had discussed in prior meetings."
@@ -87,7 +105,7 @@ Attendees included: Aaron, Bob, Craig, Nate, Nathan, Jeff, LinGe, Brian, Skip
 
 ## September 13th, 2023
 
-Attendees included: Aaron, Baldev, Nathan, Jeff, LinGe, Brian
+Attendees included: Aaron, Baldev, Nathan, Jeff, LinGe, Brian, Wentzel
 
 ### iValt 
 
