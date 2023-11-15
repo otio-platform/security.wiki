@@ -1,3 +1,27 @@
+## November 15th, 2023
+
+Attendees included: Barnett, Kent Buss, Debban, Knapp, Krishan, Lottman, Qui, Wentzel
+
+### iValt 
+
+### QuSecure 
+
+### TAS
+
+
+## November 8th, 2023
+
+Attendees included: Barnett, Lottman, Qui
+
+### iValt 
+
+### QuSecure 
+
+### TAS
+* Wentzel was unavailable for this meeting as he was meeting with Tommy, Amit, Ammo, and Shadow.
+* Barnett reviewed an existing game plan to destroy the old cluster, create new cluster with a special config from Gaige, reconfigure missing load balancer ports, run the installer, run Splunk integration installer, and run the QuEverywhere installer and registration.
+
+
 ## November 1th, 2023
 
 Attendees included: Barnett, Kent Buss, Debban, Knapp, Krishan, Lottman, Qui, Wentzel
