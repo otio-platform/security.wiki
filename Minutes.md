@@ -1,20 +1,28 @@
 ## November 15th, 2023
 
-Attendees included: Barnett, Kent Buss, Debban, Knapp, Krishan, Lottman, Qui, Wentzel
+Attendees included: Barnett, Kent Buss, Debban, Knapp, Krishan, Lottman, Qui, Wentzel, Gleason,
 
-### iValt 
+### iValt
+* New features come next month, and pending feedback on embedded code.
 
-### QuSecure 
+### QuSecure
+* The product does require Splunk and Open Shift administrators for existing documentation.
+* The existing documentation appears to require RHEL throughout every instance.
+* Script could be provided to help install/configure Splunk, but this works contrary to the initial business goals.
+* We will bring standup backs to help bring day-to-day troubleshooting and resolution on board.
+* Meeting concluding with parking log conversation between Nathan and Jeff and a fly on the wall.
 
 ### TAS
+* Barnett, on step 14/15. Issues from last week were resolved and allowed movement on to the next step. Open Shift and first QuSecure installed completed 100%.
+* Splunk errors still blocking progress to the next step. Possible confusion regarding lack of details to install Open Shift and Splunk.
+* Splunk and Open Shift administrators are required for custom installation of QuProtect's documentation. We will help fill in any details documentation is missing. But, this has added challenges to figuring out how this all comes together.
 
 
 ## November 8th, 2023
 
-Attendees included: Barnett, Lottman, Qui
+Attendees included: Barnett, Lottman, Baldev, Brian, LinGui, Jeff, Garrison, Jeff.
 
 ### iValt 
-
 ### QuSecure 
 
 ### TAS
