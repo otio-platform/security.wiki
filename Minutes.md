@@ -1,3 +1,16 @@
+## November 22th, 2023
+
+Attendees included: Barnett, Kent Buss, Debban, Knapp, Krishan, Lottman, Qui, Gleason,
+
+### iValt
+* 
+
+### QuSecure
+* 
+
+### TAS
+* 
+
 ## November 15th, 2023
 
 Attendees included: Barnett, Kent Buss, Debban, Knapp, Krishan, Lottman, Qui, Wentzel, Gleason,
