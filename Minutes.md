@@ -1,15 +1,15 @@
 ## November 22th, 2023
 
-Attendees included: Barnett, Kent Buss, Debban, Knapp, Krishan, Lottman, Qui, Gleason,
+Attendees included: Barnett, Kent Buss, Krishan, Woodward, Gleason,
 
 ### iValt
-* 
+* Baldev, some new features in 10-14 days. Working with Techslayers to resolve some encryption issues.
 
 ### QuSecure
-* 
+* Garrison, worked with Barnett after the status update to continue troubleshooting. Garrison believes it is an easy fix but we will need to wait for LinGe or Jeff to assist on Monday.
 
 ### TAS
-* 
+* Barnett, working on the final step of registering a client in the QuEverywhere UI. The client is not moving into the active state for some reason and we have not figured out exactly why yet. Barnett is working with Gaige, Jeff, and LinGe to resolve it. After this I will be able to test the system against a generic website and then proceeding to test against a staging version of our application, TxPro.
 
 ## November 15th, 2023
 
